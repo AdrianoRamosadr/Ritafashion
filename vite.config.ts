@@ -30,6 +30,11 @@ export default defineConfig(() => {
           if (fs.existsSync(distDir) && fs.existsSync(publicImages)) {
             fs.cpSync(publicImages, distImages, {recursive: true, force: true});
           }
+          const rootFavicon = path.resolve(__dirname, 'favicon.ico');
+          const distFavicon = path.resolve(distDir, 'favicon.ico');
+          if (fs.existsSync(distDir) && fs.existsSync(rootFavicon)) {
+            fs.copyFileSync(rootFavicon, distFavicon);
+          }
         },
       },
     ],

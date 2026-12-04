@@ -50,7 +50,7 @@
   ],
   "rewrites": [
     {
-      "source": "/((?!css/|js/|images/).*)",
+      "source": "/((?!css/|js/|images/|favicon\\.ico).*)",
       "destination": "/index.html"
     }
   ]
