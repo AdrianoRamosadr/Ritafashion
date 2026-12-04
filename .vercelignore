@@ -1,0 +1,14 @@
+node_modules
+dist
+build
+src
+.aistudio
+.env
+.env.*
+bun.lock
+package.json
+tsconfig.json
+vite.config.ts
+metadata.json
+*.log
+.DS_Store
