@@ -1,0 +1,6 @@
+{
+  "name": "BELLA SANDÁLIAS",
+  "description": "Loja virtual elegante de sandálias femininas — elegância e conforto em cada passo.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
